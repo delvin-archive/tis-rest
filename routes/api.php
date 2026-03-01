@@ -12,5 +12,5 @@ Route::get('/status', function (Request $request) {
 });
 
 Route::get('/greet/{name}', function (Request $request, $name) {
-    return ['message' => 'Hello, ' . $name];
+    return ['message' => 'Hello, ' . $name . '!'];
 });
